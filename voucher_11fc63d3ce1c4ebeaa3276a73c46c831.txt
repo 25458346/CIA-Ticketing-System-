@@ -1,0 +1,14 @@
+Voucher ID: 11fc63d3ce1c4ebeaa3276a73c46c831
+Issued: 2026-01-24 19:56:15
+Start zone: 1 - Central
+Destination zone: 2 - Midtown
+Zones travelled: 2
+
+Category	Count	Fare/Zone	Zones	Total
+adult	1	2105	2	4210
+child	0	1410	2	0
+senior	0	1025	2	0
+student	0	1750	2	0
+
+Total passengers: 1
+Total paid: 4210 cents
